@@ -9,7 +9,7 @@ Download the game from the [Releases](https://github.com/SpeedyOrc-C/fxTap/relea
 
 Transfer the game to your calculator, and the way to do it depends on your model:
 
-## fx-9860GIII
+## fx-9860GIII / fx-CG50
 
 1. Connect your calculator to your PC with a USB cable.
 2. Transfer the game to your calculator.
@@ -51,7 +51,7 @@ Malody is a paid shareware available from [Steam](https://store.steampowered.com
 
 # Converting the beatmap to fxTap's format
 
-Follow the [guide in fxTap-Adapter's Wiki](https://github.com/SpeedyOrc-C/fxTap-Adapter/wiki).
+Follow the [guide in fxTap Adapter's Wiki](https://github.com/SpeedyOrc-C/fxTap-Adapter/wiki).
 
 After you got a beatmaps with an `.fxt` extension, send it to your calculator.
 
