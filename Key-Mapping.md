@@ -3,7 +3,7 @@ The keys you're gonna press during the gameplay are determined by a 2-stage mapp
 # First Stage
 
 In the first stage, column numbers in the beatmap are mapped to logical keys.
-For example, a 4K beatmap has column number 1~4, and 6K has 1~6. There are two schemes available for this stage: **beatmania IIDX** and **DJMax**.
+For example, a 4K beatmap has column number 1\~4, and 6K has 1\~6. There are two schemes available for this stage: **beatmania IIDX** and **DJMax**.
 
 Logical keys are **K1, K2, ..., K9, and S1**.
 
@@ -18,7 +18,7 @@ For others, column numbers and logical keys are the same. If you open a beatmap 
 ## DJMax
 
 This scheme allows **1K to 9K**.
-Here is the logical keys used by 1K to 9K:
+Here are the logical keys used by 1K to 9K:
 
 1. K5
 2. K4, K6
@@ -32,4 +32,4 @@ Here is the logical keys used by 1K to 9K:
 
 # Second Stage
 
-In the second sage, locigal keys are mapped to physical keys on your calculator. You can use all keys in the **lower part, middle part and function keys**.
+In the second sage, locigal keys are mapped to physical keys on your calculator. You can use **function keys**, all keys in the **lower and middle part**.
